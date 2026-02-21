@@ -1,3 +1,7 @@
 memory_all.md
 memory_all.md
 node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
